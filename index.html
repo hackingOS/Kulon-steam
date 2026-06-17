@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riki Steam Car Wash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">RIKI STEAM</div>
+      <a href="#booking" class="nav-btn">Booking</a>
+    </nav>
+
+    <div class="hero-content">
+      <p class="badge">Steam Motor • Mobil • Hidrolik</p>
+      <h1>Booking Cuci Kendaraan Lebih Gampang</h1>
+      <p>
+        Pilih layanan, jam datang, metode bayar, lalu konfirmasi langsung lewat WhatsApp.
+      </p>
+      <a href="#booking" class="cta">Booking Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Layanan Kami</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Steam Motor</h3>
+          <p>Cuci motor cepat, bersih, cocok untuk harian.</p>
+          <strong>Mulai Rp15.000</strong>
+        </div>
+        <div class="card">
+          <h3>Steam Mobil</h3>
+          <p>Cuci mobil luar, kolong, dan area detail.</p>
+          <strong>Mulai Rp35.000</strong>
+        </div>
+        <div class="card">
+          <h3>Mobil Hidrolik</h3>
+          <p>Cuci kolong lebih maksimal dengan mesin hidrolik.</p>
+          <strong>Mulai Rp50.000</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location">
+      <h2>Lokasi</h2>
+      <p><b>Alamat:</b> Isi alamat usaha steam lu di sini</p>
+      <p><b>Jam buka:</b> 08.00 - 21.00 WIB</p>
+      <a class="map-btn" href="https://maps.google.com" target="_blank">Buka Google Maps</a>
+    </section>
+
+    <section class="section booking" id="booking">
+      <h2>Form Booking Steam</h2>
+      <form id="bookingForm">
+        <label>Nama</label>
+        <input type="text" id="nama" placeholder="Contoh: Riki" required />
+
+        <label>Nomor WhatsApp</label>
+        <input type="tel" id="wa" placeholder="Contoh: 08123456789" required />
+
+        <label>Jenis Kendaraan</label>
+        <select id="kendaraan" required>
+          <option value="">Pilih kendaraan</option>
+          <option>Motor</option>
+          <option>Mobil</option>
+          <option>Mobil Hidrolik</option>
+        </select>
+
+        <label>Paket Layanan</label>
+        <select id="paket" required>
+          <option value="">Pilih paket</option>
+          <option>Steam Biasa</option>
+          <option>Steam + Kolong</option>
+          <option>Steam Hidrolik</option>
+          <option>Steam + Salon Ringan</option>
+        </select>
+
+        <div class="row">
+          <div>
+            <label>Tanggal Datang</label>
+            <input type="date" id="tanggal" required />
+          </div>
+          <div>
+            <label>Jam Datang</label>
+            <input type="time" id="jam" required />
+          </div>
+        </div>
+
+        <label>Metode Bayar</label>
+        <select id="bayar" required>
+          <option value="">Pilih pembayaran</option>
+          <option>Cash di Tempat</option>
+          <option>Transfer Bank</option>
+          <option>QRIS</option>
+          <option>DANA / OVO / GoPay</option>
+        </select>
+
+        <label>Catatan Tambahan</label>
+        <textarea id="catatan" placeholder="Contoh: Mobil Avanza warna hitam"></textarea>
+
+        <button type="submit">Kirim Booking ke WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Riki Steam Car Wash. Booking cepat via WhatsApp.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
